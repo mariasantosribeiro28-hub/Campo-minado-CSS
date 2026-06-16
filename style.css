@@ -1,0 +1,61 @@
+:root {
+    --grid-gap: 8px;
+    --background-color: #212529;
+    --cell-color-initial: #6c757d;
+    --cell-color-html: #e34f26;
+    --cell-color-css: #264de4;
+    --border-radius: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--background-color);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: var(--grid-gap);
+    width: 100%;
+    max-width: 1200px;
+}
+
+.cell {
+    aspect-ratio: 1/1;
+    background: var(--cell-color-initial);
+    border-radius: var(--border-radius);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    transform: scale(1.05);
+}
+
+.type-html {
+    background: var(--cell-color-html);
+}
+
+.type-css {
+    background: var(--cell-color-css);
+}
+
+.revealed {
+    background: white;
+    color: black;
+}
